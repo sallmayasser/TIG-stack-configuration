@@ -212,6 +212,13 @@ sudo systemctl restart grafana
   ![service mail](images/svc_mail.png)
 
 ---
+## send alerts to SNS Server 
+  - SNS server alerts 
+  ![SNS server alerts ](images/sns_contact.png)
+  - SNS alerts firing 
+  ![SNS alerts firing](images/sns_firing.png)
+  - SNS server result
+  ![Server result](images/sns_server.png)
 
 > [!NOTE]
 > All alert queries are provided in this file: [Queries](alerts_query.md)
